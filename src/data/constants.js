@@ -1,10 +1,10 @@
 export const Bio = {
   name: "Vroksi Roy",
-  role: "Lead Engineer",
+  role: "Senior Software Engineer",
   location: "Ahmedabad, India",
   timezone: "Asia/Kolkata",
   intro:
-    "I'm a Lead Engineer with 7.5+ years of shipping React Native and Next.js products in healthcare, AI, fintech and social. I own the whole path: architecture, Node.js services, mobile delivery, CI/CD and production. I also make the engineers around me better.",
+    "I'm a Senior Software Engineer with 7.5+ years of shipping React Native and Next.js products in healthcare, AI, fintech and social. I own the whole path: architecture, Node.js services, mobile delivery, CI/CD and production. I also make the engineers around me better.",
   email: "royvroksi@gmail.com",
   phone: "+91 99098 27255",
   github: "https://github.com/vroksiroy",
@@ -47,7 +47,7 @@ export const principles = [
 export const experiences = [
   {
     id: 0,
-    role: "Lead Engineer, Next.js & React Native",
+    role: "Senior Software Engineer, Next.js & React Native",
     company: "Bacancy Technology",
     location: "Ahmedabad",
     date: "2022 - Now",
